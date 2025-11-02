@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login SITTA</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="login-container">
+      <h2>Login SITTA</h2>
+
+      <input type="email" id="email" placeholder="Email UT" />
+      <input type="password" id="password" placeholder="Password UT" />
+
+      <button onclick="login()">Login</button>
+
+      <p class="links">
+        <a href="#" onclick="openModal('lupaPassword')">Lupa Password?</a> |
+        <a href="#" onclick="openModal('daftar')">Daftar</a>
+      </p>
+    </div>
+
+    <!-- Modal -->
+    <div id="lupaPassword" class="modal">
+      <div class="modal-content">
+        <span onclick="closeModal('lupaPassword')" class="close">&times;</span>
+        <h3>Lupa Password</h3>
+        <p>Silakan hubungi admin UT untuk reset password.</p>
+      </div>
+    </div>
+
+    <div id="daftar" class="modal">
+      <div class="modal-content">
+        <span onclick="closeModal('daftar')" class="close">&times;</span>
+        <h3>Pendaftaran Akun</h3>
+        <p>Fitur belum tersedia (dummy).</p>
+      </div>
+    </div>
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
